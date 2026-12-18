@@ -325,13 +325,14 @@ function setPlay(p){
   $('lbPlay').innerHTML = p ? PAUSE : PLAY;
   $('lbPlay').setAttribute('aria-label', p ? 'Pause film' : 'Play film');
   clearInterval(timer);
-  if (p) { restartBar(); timer = setInterval(() => go(1), FILM_MS); }
+  if (p) restartBar();
   else { $('bar').style.transition = 'none'; $('bar').style.width = '0'; }
 }
 function restartBar(){
   const b = $('bar'); b.style.transition = 'none'; b.style.width = '0'; void b.offsetWidth;
   b.style.transition = 'width ' + FILM_MS + 'ms linear'; b.style.width = '100%';
-  clearInterval(timer); timer = setInterval(() => go(1), FILM_MS);
+  clearInterval(timer);
+  timer = setInterval(() => { if (playing && lb.classList.contains('on') && !document.hidden) go(1); else if (!playing) clearInterval(timer); }, FILM_MS);
 }
 
 $('lbX').addEventListener('click', closeLB);
