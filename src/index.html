@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dheera's Upanayanam 2026</title>
+<meta name="description" content="Dheera's Upanayanam 2026: every photograph from the day.">
+<meta name="theme-color" content="#0a0806">
+<link rel="preconnect" href="https://lh3.googleusercontent.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0806;--ink:#f3ece2;--dim:#a2978a;--line:#2a241e;--saffron:#e8762c;--gold:#d9b36c;--ease:cubic-bezier(.2,.7,.1,1)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);scroll-behavior:smooth}
+body{font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:3px}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(1%,3%)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<style>
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#000;isolation:isolate}
+.hero .slide{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 2.4s ease;transform-origin:center}
+.hero .slide.on{opacity:1;animation:kb 12s linear forwards}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.75) 100%),linear-gradient(180deg,rgba(0,0,0,.35) 0,transparent 30%,transparent 55%,rgba(10,8,6,1) 100%);z-index:1}
+.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:7vh;background:#000;z-index:2;transition:height 1.6s var(--ease)}
+.bars::before{top:0}.bars::after{bottom:0}
+.hero.open .bars::before,.hero.open .bars::after{height:0}
+.hero-copy{position:absolute;inset:auto 0 0;z-index:3;padding:0 max(24px,6vw) max(9vh,72px);display:grid;gap:14px}
+.kicker{font:italic 400 clamp(26px,3.2vw,40px)/1 "Cormorant Garamond",serif;color:var(--gold);opacity:0;transform:translateY(12px);transition:1.2s var(--ease) .6s}
+.hero h1{font:italic 400 clamp(64px,13vw,200px)/.9 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em;opacity:0;transform:translateY(30px);transition:1.6s var(--ease) .3s}
+.hero p{max-width:46ch;color:#d9d0c4;opacity:0;transition:1.2s var(--ease) 1s}
+.hero.open .kicker,.hero.open h1,.hero.open p{opacity:1;transform:none}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;opacity:0;transition:1.2s var(--ease) 1.2s}
+.hero.open .cta{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid rgba(243,236,226,.35);font-size:15px;font-weight:500;text-decoration:none;transition:background .3s,border-color .3s,color .3s;backdrop-filter:blur(6px)}
+.btn:hover{background:var(--ink);color:#0a0806;border-color:var(--ink)}
+.btn.solid{background:var(--saffron);border-color:var(--saffron);color:#140a02}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.hero h1 .yr{font-style:normal;font-size:.32em;color:var(--gold);letter-spacing:0;vertical-align:.9em;margin-left:.1em}
+.scrollhint{position:absolute;right:max(24px,6vw);bottom:max(9vh,72px);z-index:3;font-size:12px;color:var(--dim);writing-mode:vertical-rl;letter-spacing:.08em}
+@media(max-width:700px){.scrollhint{display:none}}
+@media(max-width:600px){.brand{font-size:19px}}
+</style>
+<header class="hero" id="hero">
+  <div class="bars" aria-hidden="true"></div>
+  <div id="slides"></div>
+  <div class="hero-copy">
+    <div class="kicker">Dheera's</div>
+    <h1>Upanayanam <span class="yr">2026</span></h1>
+    <p>A day of mantras, fire and blessings. <span id="count">2,365</span> photographs, kept together.</p>
+    <div class="cta">
+      <button class="btn solid" id="playAll" type="button"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg>Play the film</button>
+      <a class="btn" href="#gallery">Browse photos</a>
+    </div>
+  </div>
+  <div class="scrollhint" aria-hidden="true">Scroll</div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:40;background:rgba(10,8,6,.82);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1600px;margin:auto;padding:10px max(16px,3vw);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.brand{font:italic 600 24px/1 "Cormorant Garamond",serif;margin-right:auto;padding-right:12px}
+.tab{min-height:44px;padding:0 16px;border-radius:999px;font-size:14px;color:var(--dim);transition:color .3s,background .3s}
+.tab b{font-weight:500;color:var(--ink);margin-left:6px;opacity:.55}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected=true]{background:var(--ink);color:#0a0806}
+.tab[aria-selected=true] b{color:#0a0806}
+.icon{width:44px;height:44px;border-radius:999px;display:grid;place-items:center;color:var(--dim);transition:color .3s,background .3s}
+.icon:hover{color:var(--ink);background:#1c1813}
+</style>
+<nav class="nav" id="gallery" aria-label="Chapters">
+  <div class="nav-in">
+    <div class="brand">Dheera's Upanayanam 2026</div>
+    <div role="tablist" id="tabs" style="display:flex;gap:4px;flex-wrap:wrap"></div>
+    <button class="icon" id="dens" type="button" title="Change grid size" aria-label="Change grid size"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M1 1h7v7H1zM10 1h7v7h-7zM1 10h7v7H1zM10 10h7v7h-7z" fill="currentColor"/></svg></button>
+    <button class="icon" id="shuffle" type="button" title="Shuffle" aria-label="Shuffle order"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 4h3c5 0 5 10 10 10h3M14 11l3 3-3 3M1 14h3c2 0 3-1.5 4-3.5M10 6.5C11 5 12 4 14 4h3M14 1l3 3-3 3"/></svg></button>
+  </div>
+</nav>
+
+<style>
+.chapter{max-width:1600px;margin:auto;padding:72px max(16px,3vw) 28px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:16px}
+.chapter h2{font:400 clamp(40px,6vw,76px)/1 "Cormorant Garamond",serif}
+.chapter h2 i{color:var(--saffron)}
+.chapter .meta{color:var(--dim);font-size:14px;text-align:right}
+.grid{--min:260px;max-width:1600px;margin:auto;padding:0 max(16px,3vw) 80px;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--min),1fr));grid-auto-flow:dense;gap:6px}
+.grid.dense{--min:150px}
+.grid.loose{--min:420px}
+.tile{position:relative;aspect-ratio:3/2;overflow:hidden;background:#15110d;border-radius:2px;cursor:zoom-in;content-visibility:auto;contain-intrinsic-size:auto 200px}
+.tile.big{grid-column:span 2;grid-row:span 2}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transform:scale(1.06);transition:opacity .9s ease,transform 1.4s var(--ease),filter .6s}
+.tile img.ld{opacity:1;transform:scale(1)}
+.tile:hover img.ld{transform:scale(1.04);filter:brightness(1.08)}
+.tile .n{position:absolute;left:10px;bottom:8px;font-size:12px;color:#fff;opacity:0;transition:opacity .3s;text-shadow:0 1px 6px #000}
+.tile:hover .n,.tile:focus-visible .n{opacity:.85}
+@media(max-width:600px){.grid{--min:140px;gap:3px}.grid.loose{--min:100%}.grid.dense{--min:96px}.tile.big{grid-column:span 2;grid-row:span 2}.chapter{grid-template-columns:1fr}.chapter .meta{text-align:left}}
+.more{display:flex;justify-content:center;padding:0 0 100px}
+</style>
+<main id="main"></main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:56px max(16px,3vw) 64px;text-align:center;color:var(--dim);font-size:14px;display:grid;gap:10px}
+footer .big{font:italic 400 clamp(32px,5vw,56px)/1 "Cormorant Garamond",serif;color:var(--ink)}
+footer a{color:var(--gold);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+<footer>
+  <div class="big">Shubham bhavatu</div>
+  <div>Made by Dheera Jayachitra, Founder and CEO of <a href="https://studiosdpe.com">studiosdpe.com</a> and <a href="https://studio4.one">studio4.one</a></div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:100;background:#000;display:grid;grid-template-rows:auto minmax(0,1fr) auto;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.lb.on{opacity:1;visibility:visible}
+@media(pointer:coarse){#lbHint{visibility:hidden}}
+.lb-top,.lb-bot{display:flex;align-items:center;gap:6px;padding:10px max(12px,2vw);padding-top:max(10px,env(safe-area-inset-top));z-index:3}
+.lb-bot{padding-bottom:max(10px,env(safe-area-inset-bottom));justify-content:center;color:var(--dim);font-size:13px}
+.lb-title{margin-right:auto;font-size:13px;color:var(--dim)}
+.lb-title b{color:var(--ink);font-weight:500;margin-right:8px}
+.stage{position:relative;overflow:hidden;touch-action:pan-y}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .8s ease}
+.stage img.on{opacity:1}
+.stage img.blur{filter:blur(18px);transform:scale(1.02)}
+.lb.film .stage img{object-fit:cover}
+.lb.film .stage img.on{animation:kb2 7s linear forwards}
+@keyframes kb2{from{transform:scale(1.0)}to{transform:scale(1.09) translate(-1%,-.6%)}}
+.lb.film .lb-top,.lb.film .lb-bot{opacity:0;transition:opacity .6s}
+.lb.film:hover .lb-top,.lb.film:hover .lb-bot{opacity:1}
+.lb.film .stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.6) 100%)}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:999px;display:grid;place-items:center;background:rgba(0,0,0,.35);color:#fff;z-index:2;opacity:.65;transition:opacity .3s,background .3s}
+.arrow:hover{opacity:1;background:rgba(0,0,0,.6)}
+.arrow.l{left:max(10px,2vw)}.arrow.r{right:max(10px,2vw)}
+@media(max-width:600px){.arrow{display:none}}
+.bar{position:absolute;left:0;bottom:0;height:2px;background:var(--saffron);width:0;z-index:2}
+.spin{position:absolute;left:50%;top:50%;width:28px;height:28px;margin:-14px;border:2px solid rgba(255,255,255,.15);border-top-color:var(--saffron);border-radius:50%;animation:sp 1s linear infinite;opacity:0;transition:opacity .3s;z-index:2}
+.stage.loading .spin{opacity:1}
+@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="lb-top">
+    <div class="lb-title" id="lbTitle"></div>
+    <button class="icon" id="lbPlay" type="button" title="Play film (space)" aria-label="Play film"></button>
+    <a class="icon" id="lbDl" href="#" target="_blank" rel="noopener" title="Open original" aria-label="Open original in Google Drive"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2v10M4.5 7.5L9 12l4.5-4.5M2 16h14"/></svg></a>
+    <button class="icon" id="lbFs" type="button" title="Fullscreen (f)" aria-label="Fullscreen"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5"/></svg></button>
+    <button class="icon" id="lbX" type="button" title="Close (esc)" aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"/></svg></button>
+  </div>
+  <div class="stage" id="stage">
+    <img id="imA" alt=""><img id="imB" alt="">
+    <div class="spin" aria-hidden="true"></div>
+    <button class="arrow l" id="prev" type="button" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 3l-7 7 7 7"/></svg></button>
+    <button class="arrow r" id="next" type="button" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3l7 7-7 7"/></svg></button>
+    <div class="bar" id="bar"></div>
+  </div>
+  <div class="lb-bot" id="lbHint">Arrow keys to move, space to play, F for fullscreen</div>
+</div>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const PLAY = '<svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg>';
+const PAUSE = '<svg width="16" height="16" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z" fill="currentColor"/></svg>';
+const BATCH = 120;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const PROXY = __PROXY__;
+function src(id, w){ return PROXY ? '/i/' + id + '?w=' + w : 'https://lh3.googleusercontent.com/d/' + id + '=w' + w; }
+function fallback(id, w){ return 'https://drive.google.com/thumbnail?id=' + id + '&sz=w' + w; }
+function fmt(n){ return n.toLocaleString('en-AU'); }
+
+// Build sections, plus an "All" view
+const sections = D.sections.map(s => ({ key: s.key, title: s.title, sub: s.sub, items: s.items.map(i => ({ id: i[0], name: i[1], sec: s.title })) }));
+const all = { key: 'all', title: 'Everything', sub: 'Both chapters in one reel', items: sections.flatMap(s => s.items) };
+const views = [sections[0], sections[1], all].filter(Boolean);
+$('count').textContent = fmt(all.items.length);
+
+let view = views[0], order = view.items.slice(), shown = 0, shuffled = false;
+let density = 0; const DENS = ['', 'dense', 'loose'];
+
+// Tabs
+$('tabs').innerHTML = views.map((v, i) => '<button class="tab" role="tab" data-i="' + i + '" aria-selected="' + (i === 0) + '">' + v.title + '<b>' + fmt(v.items.length) + '</b></button>').join('');
+$('tabs').addEventListener('click', e => {
+  const b = e.target.closest('.tab'); if (!b) return;
+  [...$('tabs').children].forEach(t => t.setAttribute('aria-selected', t === b));
+  setView(views[+b.dataset.i]);
+  try { localStorage.setItem('upa-view', b.dataset.i); } catch (_) {}
+  $('gallery').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' });
+});
+
+function setView(v){
+  view = v; order = v.items.slice(); shuffled = false; shown = 0;
+  $('main').innerHTML =
+    '<section class="chapter"><h2>' + esc(v.title) + '</h2><div class="meta">' + esc(v.sub) + '<br>' + fmt(v.items.length) + ' photographs</div></section>' +
+    '<div class="grid ' + DENS[density] + '" id="grid"></div><div class="more"><button class="btn" id="moreBtn" type="button">Load more</button></div>';
+  $('moreBtn').addEventListener('click', addBatch);
+  addBatch();
+}
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]); }
+
+function addBatch(){
+  const g = $('grid'); if (!g) return;
+  const end = Math.min(order.length, shown + BATCH);
+  let html = '';
+  for (let i = shown; i < end; i++){
+    const it = order[i];
+    const big = (i % 11 === 0) ? ' big' : '';
+    const w = big ? 1200 : 600;
+    html += '<div class="tile' + big + '" tabindex="0" data-i="' + i + '"><img loading="lazy" decoding="async" alt="Upanayanam photo ' + esc(it.name) + '" src="' + src(it.id, w) + '" data-id="' + it.id + '" data-w="' + w + '"><span class="n">' + esc(it.name) + '</span></div>';
+  }
+  g.insertAdjacentHTML('beforeend', html);
+  shown = end;
+  $('moreBtn').parentNode.style.display = shown >= order.length ? 'none' : '';
+}
+
+// Fade in loaded tiles, fall back to Drive thumbnails if the proxy fails
+document.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.tile')) e.target.classList.add('ld'); }, true);
+document.addEventListener('error', e => {
+  const im = e.target;
+  if (im.tagName !== 'IMG' || !im.dataset.id || im.dataset.fb) return;
+  im.dataset.fb = 1; im.src = fallback(im.dataset.id, im.dataset.w);
+}, true);
+
+// Infinite scroll
+const sentinel = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) addBatch(); }, { rootMargin: '1200px 0px' });
+const mo = new MutationObserver(() => { const m = document.querySelector('.more'); if (m) { sentinel.disconnect(); sentinel.observe(m); } });
+mo.observe($('main'), { childList: true });
+
+$('dens').addEventListener('click', () => { density = (density + 1) % 3; $('grid').className = 'grid ' + DENS[density]; });
+$('shuffle').addEventListener('click', () => {
+  shuffled = !shuffled;
+  order = view.items.slice();
+  if (shuffled) for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = order[i]; order[i] = order[j]; order[j] = t; }
+  $('shuffle').style.color = shuffled ? 'var(--saffron)' : '';
+  shown = 0; $('grid').innerHTML = ''; addBatch();
+});
+
+$('main').addEventListener('click', e => { const t = e.target.closest('.tile'); if (t) openLB(+t.dataset.i, false); });
+$('main').addEventListener('keydown', e => { if (e.key === 'Enter') { const t = e.target.closest('.tile'); if (t) openLB(+t.dataset.i, false); } });
+
+// Hero: crossfading Ken Burns reel
+(function hero(){
+  const pool = sections[0].items.length ? sections[0].items : all.items;
+  const picks = [];
+  const step = Math.max(1, Math.floor(pool.length / 14));
+  for (let i = Math.floor(step / 2); i < pool.length && picks.length < 14; i += step) picks.push(pool[i]);
+  const box = $('slides');
+  const w = innerWidth > 1400 ? 2560 : 1920;
+  let k = 0; const layers = [document.createElement('div'), document.createElement('div')];
+  layers.forEach(l => { l.className = 'slide'; box.appendChild(l); });
+  function show(){
+    const it = picks[k % picks.length]; const nextIt = picks[(k + 1) % picks.length];
+    const l = layers[k % 2], o = layers[(k + 1) % 2];
+    const img = new Image();
+    img.onload = () => {
+      l.style.backgroundImage = 'url("' + img.src + '")';
+      l.classList.remove('on'); void l.offsetWidth; l.classList.add('on'); o.classList.remove('on');
+      $('hero').classList.add('open');
+      new Image().src = src(nextIt.id, w);
+    };
+    img.onerror = () => { $('hero').classList.add('open'); };
+    img.src = src(it.id, w);
+    k++;
+  }
+  show();
+  setTimeout(() => $('hero').classList.add('open'), 2500);
+  if (!reduce) setInterval(() => { if (!document.hidden && !$('lb').classList.contains('on')) show(); }, 6500);
+})();
+
+// Lightbox and film mode
+let cur = 0, playing = false, timer = 0, flip = 0;
+const lb = $('lb'), stage = $('stage'), ims = [$('imA'), $('imB')];
+const FILM_MS = 5000;
+
+function openLB(i, film){
+  cur = i; lb.classList.add('on'); document.body.style.overflow = 'hidden';
+  render(true);
+  if (film) setPlay(true); else setPlay(false);
+  $('lbX').focus({ preventScroll: true });
+}
+function closeLB(){
+  setPlay(false); lb.classList.remove('on'); document.body.style.overflow = '';
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  const t = document.querySelector('.tile[data-i="' + cur + '"]'); if (t) t.focus({ preventScroll: false });
+}
+function fullW(){ const d = Math.min(devicePixelRatio || 1, 2) * Math.max(innerWidth, innerHeight); return d > 2000 ? 2560 : d > 1300 ? 1920 : 1200; }
+function render(first){
+  while (cur >= shown && shown < order.length) addBatch();
+  const it = order[cur]; if (!it) return;
+  $('lbTitle').innerHTML = '<b>' + esc(it.sec) + '</b>' + esc(it.name) + ' &middot; ' + fmt(cur + 1) + ' / ' + fmt(order.length);
+  $('lbDl').href = 'https://drive.google.com/file/d/' + it.id + '/view';
+  const nxt = ims[flip ^ 1], old = ims[flip];
+  flip ^= 1;
+  stage.classList.add('loading');
+  nxt.classList.remove('on', 'blur');
+  const big = src(it.id, fullW());
+  const pre = new Image();
+  let done = false;
+  pre.onload = () => { done = true; swap(nxt, old, big, false); };
+  pre.onerror = () => { done = true; swap(nxt, old, fallback(it.id, 1920), false); };
+  pre.src = big;
+  // show the cached thumbnail blurred while the full size arrives
+  setTimeout(() => { if (!done && !playing) swap(nxt, old, src(it.id, 600), true); }, first ? 0 : 120);
+  for (const d of [1, 2, -1]) { const p = order[(cur + d + order.length) % order.length]; if (p) new Image().src = src(p.id, fullW()); }
+}
+function swap(nxt, old, url, blur){
+  nxt.src = url; nxt.alt = 'Upanayanam photo ' + order[cur].name;
+  nxt.classList.toggle('blur', blur);
+  nxt.classList.remove('on'); void nxt.offsetWidth; nxt.classList.add('on');
+  old.classList.remove('on');
+  if (!blur) stage.classList.remove('loading');
+}
+function go(d){ cur = (cur + d + order.length) % order.length; render(false); if (playing) restartBar(); }
+function setPlay(p){
+  playing = p; lb.classList.toggle('film', p);
+  $('lbPlay').innerHTML = p ? PAUSE : PLAY;
+  $('lbPlay').setAttribute('aria-label', p ? 'Pause film' : 'Play film');
+  clearInterval(timer);
+  if (p) { restartBar(); timer = setInterval(() => go(1), FILM_MS); }
+  else { $('bar').style.transition = 'none'; $('bar').style.width = '0'; }
+}
+function restartBar(){
+  const b = $('bar'); b.style.transition = 'none'; b.style.width = '0'; void b.offsetWidth;
+  b.style.transition = 'width ' + FILM_MS + 'ms linear'; b.style.width = '100%';
+  clearInterval(timer); timer = setInterval(() => go(1), FILM_MS);
+}
+
+$('lbX').addEventListener('click', closeLB);
+$('prev').addEventListener('click', () => go(-1));
+$('next').addEventListener('click', () => go(1));
+$('lbPlay').addEventListener('click', () => setPlay(!playing));
+$('lbFs').addEventListener('click', () => {
+  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  else if (lb.requestFullscreen) lb.requestFullscreen().catch(() => {});
+});
+$('playAll').addEventListener('click', () => {
+  const allIdx = views.indexOf(all);
+  if (view !== all) { [...$('tabs').children].forEach((t, i) => t.setAttribute('aria-selected', i === allIdx)); setView(all); }
+  openLB(0, true);
+  if (lb.requestFullscreen && matchMedia('(pointer:fine)').matches) lb.requestFullscreen().catch(() => {});
+});
+addEventListener('keydown', e => {
+  if (!lb.classList.contains('on')) return;
+  if (e.key === 'Escape') closeLB();
+  else if (e.key === 'ArrowRight') go(1);
+  else if (e.key === 'ArrowLeft') go(-1);
+  else if (e.key === ' ') { e.preventDefault(); setPlay(!playing); }
+  else if (e.key === 'f' || e.key === 'F') $('lbFs').click();
+});
+let sx = 0, sy = 0;
+stage.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+stage.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+  if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1);
+  else if (dy > 90) closeLB();
+});
+
+let start = 0;
+try { start = +(localStorage.getItem('upa-view') || 0); } catch (_) {}
+if (!views[start]) start = 0;
+[...$('tabs').children].forEach((t, i) => t.setAttribute('aria-selected', i === start));
+setView(views[start]);
+}
+</script>
+</body>
+</html>
